@@ -8,13 +8,13 @@ terraform {
     }
   }
 
-  cloud {
+  /*cloud {
     organization = "Ravi-Terraform450"
 
     workspaces {
       name = "GCP-Infrastructure"
     }
   }
-}
+}*/
 
 
