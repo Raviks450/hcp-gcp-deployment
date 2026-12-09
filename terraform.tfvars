@@ -27,4 +27,30 @@ instances = {
       role = "backend"
     }
   }
+  "app-server-01" = {
+    machine_type = "e2-standard-2"
+    zone         = "us-central1-b"
+    image        = "debian-cloud/debian-12"
+    disk_size_gb = 300
+    disk_type    = "pd-balanced"
+    tags         = ["database1", "database2"]
+    labels = {
+      env  = "prod"
+      role = "backend"
+    }
+  }
+  "mdm-server-01" = {
+    machine_type = "e2-standard-2"
+    zone         = "us-central1-b"
+    image        = "debian-cloud/debian-13"
+    disk_size_gb = 300
+    disk_type    = "pd-balanced"
+    tags         = ["database1", "database2"]
+    labels = {
+      env  = "prod"
+      role = "backend"
+    }
+  }
 }
+
+
