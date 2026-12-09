@@ -9,7 +9,7 @@ terraform {
   }
 }
 
-  /*cloud {
+/*cloud {
     organization = "Ravi-Terraform450"
 
     workspaces {

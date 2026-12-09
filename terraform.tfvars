@@ -1,6 +1,30 @@
 #Global
-project_id   = "qwiklabs-gcp-01-d6426de69875"
-region       = "us-central1"
-vm_name      = "hcp-dev-vm"
-machine_type = "e2-medium"
-zone         = "us-central1-c"
+project_id = "qwiklabs-gcp-01-d6426de69875"
+region     = "us-central1"
+
+instances = {
+  "web-server-01" = {
+    machine_type = "e2-medium"
+    zone         = "us-central1-a"
+    image        = "debian-cloud/debian-11"
+    disk_size_gb = 100
+    disk_type    = "pd-ssd"
+    tags         = ["http-server", "web"]
+    labels = {
+      env  = "prod"
+      role = "frontend"
+    }
+  }
+  "db-server-01" = {
+    machine_type = "e2-standard-2"
+    zone         = "us-central1-b"
+    image        = "debian-cloud/debian-12"
+    disk_size_gb = 200
+    disk_type    = "pd-balanced"
+    tags         = ["database1", "database2"]
+    labels = {
+      env  = "prod"
+      role = "backend"
+    }
+  }
+}
