@@ -27,5 +27,5 @@ resource "google_compute_instance" "vm" {
   }
 
   tags   = each.value.tags
-  labels = each.value.tags
+  labels = each.value.labels
 }
