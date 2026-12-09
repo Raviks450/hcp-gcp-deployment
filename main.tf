@@ -14,7 +14,7 @@ resource "google_compute_instance" "vm" {
   for_each     = var.instances
   name         = each.key
   machine_type = each.value.machine_type
-  zone         = var.value.zone
+  zone         = each.value.zone
 
   boot_disk {
     initialize_params {
