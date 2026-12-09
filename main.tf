@@ -1,5 +1,5 @@
 resource "google_compute_network" "vpc" {
-  name                    = "hcp-dev2-vpc"
+  name                    = "hcp-dev-vpc"
   auto_create_subnetworks = false
 }
 
