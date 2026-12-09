@@ -7,6 +7,7 @@ terraform {
       version = ">=8.10.0, < 9.0"
     }
   }
+}
 
   /*cloud {
     organization = "Ravi-Terraform450"
